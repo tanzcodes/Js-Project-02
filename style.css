@@ -1,0 +1,51 @@
+ body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 90%;
+            max-width: 400px;
+        }
+
+        h2 { color: #333; margin-bottom: 20px; }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 16px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        input:focus { border-color: #007bff; }
+
+        .message-box {
+            padding: 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            min-height: 30px;
+            background-color: #eee;
+            color: #555;
+            transition: all 0.4s ease;
+        }
+
+        /* Classes for dynamic colors */
+        .red { background-color: #ff4d4d; color: white; }
+        .yellow { background-color: #ffcc00; color: #333; }
+         .green { background-color: #2ecc71; color: white; }
